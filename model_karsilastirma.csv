@@ -1,0 +1,3 @@
+model,MSE,MAE,RMSE,R2
+MSE ile eğitilen,1.2133,0.8765,1.1015,0.9598
+MAE ile eğitilen,0.8988,0.7698,0.948,0.9702
