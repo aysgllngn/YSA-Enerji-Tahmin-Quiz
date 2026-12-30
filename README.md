@@ -2,6 +2,8 @@
 
 Ayşegül Birangan
 
+Kod yapay zeka yardımıyla hazırlandı. Senaryoları ve soru cevaplarında şahsi katkılarım bulunmaktadır.
+
 ## Projenin amacı
 
 Ortam sıcaklığı, evdeki kişi sayısı, aktif cihaz sayısı ve ortalama cihaz kullanım süresine bakarak bir evin günlük enerji tüketimini (kWh) tahmin eden bir yapay sinir ağı (YSA) geliştirmek.
