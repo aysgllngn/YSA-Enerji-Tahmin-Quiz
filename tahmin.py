@@ -15,12 +15,12 @@ olcekleyici = joblib.load("olcekleyici.pkl")
 
 senaryolar = pd.DataFrame(
     {
-        "ortam_sicakligi": [22.0, 35.0, 0.0],
-        "kisi_sayisi": [1, 4, 6],
-        "aktif_cihaz_sayisi": [4, 10, 18],
-        "ort_kullanim_suresi": [3.0, 6.0, 10.0],
+        "ortam_sicakligi": [27.0, 35.0, 0.0],
+        "kisi_sayisi": [3, 4, 6],
+        "aktif_cihaz_sayisi": [5, 10, 18],
+        "ort_kullanim_suresi": [6.0, 6.0, 10.0],
     },
-    index=["Tek kişilik ev, ılık gün", "4 kişilik aile, sıcak yaz günü",
+    index=["bizim ev, ılık gün", "4 kişilik aile, sıcak yaz günü",
            "Kalabalık ev, soğuk kış günü"],
 )
 
