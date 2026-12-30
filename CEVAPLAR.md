@@ -1,7 +1,7 @@
 # Değerlendirme Sorularının Cevapları
 
 **1. Bu problem neden bir regresyon problemidir?**
-Çünkü tahmin ettiğimiz şey bir sınıf (örneğin "az" veya "çok") değil, sürekli bir sayıdır: günlük enerji tüketimi (örneğin 14,69 kWh).
+Çünkü modelin tahmin ettiği şey bir sınıflandırma (örneğin "kedi" veya "köpek") değil, sürekli bir sayıdır yani regresyondur: günlük enerji tüketimi (örneğin 14,69 kWh).
 
 **2. MSE ve MAE arasındaki fark nedir?**
 MSE hataların karesinin, MAE ise hataların mutlak değerinin ortalamasını alır. Hatalar 1 ve 5 kWh ise MAE = (1 + 5) / 2 = 3, MSE = (1 + 25) / 2 = 13 olur. MAE'nin birimi kWh, MSE'nin birimi kWh² olduğu için MAE'yi yorumlamak daha kolaydır.
