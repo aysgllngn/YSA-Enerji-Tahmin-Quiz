@@ -81,7 +81,7 @@ Aynı test verisi üzerinde:
 | Ev | Sıcaklık | Kişi | Cihaz | Süre | Tahmin |
 |---|---|---|---|---|---|
 | Tek kişilik ev, ılık gün | 22 °C | 1 | 4 | 3 saat | 5.41 kWh |
-| 4 kişilik aile, sıcak yaz günü | 35 °C | 4 | 10 | 6 saat | 14.69 kWh |
+| Bizim ev, ılık gün | 27 °C | 3 | 5 | 6 saat | 8.64 kWh |
 | Kalabalık ev, soğuk kış günü | 0 °C | 6 | 18 | 10 saat | 29.72 kWh |
 
 Eğitim başka bir bilgisayarda tekrarlanırsa sonuçlar küçük farklar gösterebilir.
